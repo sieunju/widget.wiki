@@ -6,6 +6,7 @@
 - [ProgressView](https://github.com/sieunju/widget/wiki/ProgressView)
 - [CustomLayout](https://github.com/sieunju/widget/wiki/CustomLayout)
 - [CustomTextView](https://github.com/sieunju/widget/wiki/CustomTextView)
+- [FlexibleImageView](https://github.com/sieunju/widget/wiki/FlexibleImageView)
 
 </details>
 
