@@ -8,7 +8,8 @@
 </details>
 
 <details>
-<summary><strong>Coordinator.Behavior></strong><summary>
+
+<summary><strong>Coordinator.Behavior</strong></summary>
 
 - [Behavior](bbb)
 
