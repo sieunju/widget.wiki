@@ -3,7 +3,7 @@
 <details>
 <summary><strong>View</strong></summary>
 
-- [Progress](https://github.com/sieunju/widget/wiki/ProgressView)
+- [ProgressView](https://github.com/sieunju/widget/wiki/ProgressView)
 
 </details>
 
