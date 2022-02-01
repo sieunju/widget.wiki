@@ -53,3 +53,4 @@
 ```
 
 ### 사용 캡처 화면
+![ParallaxView](https://user-images.githubusercontent.com/33802191/151982959-9f6c379a-08f4-44c9-aa9e-2aafeef0a497.gif)
