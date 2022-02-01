@@ -1,5 +1,3 @@
-# ProgressView
-
 ### 요약 (Summary)
 
 - SurfaceView 기반으로 만든 LineProgressBar 입니다.
