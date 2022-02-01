@@ -63,3 +63,4 @@
     ```
 
 ### 사용 캡처 화면
+![FlexibleImageView](https://user-images.githubusercontent.com/33802191/143772342-892044a6-eee7-4e12-aecf-28799496ad38.gif)
