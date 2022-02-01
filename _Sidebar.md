@@ -16,3 +16,11 @@
 - [TranslationBehavior](https://github.com/sieunju/widget/wiki/TranslationBehavior)
 
 </details>
+
+<details>
+
+<summary><strong>RecyclerView</strong></summary>
+
+- [ParallaxView](https://github.com/sieunju/widget/wiki/ParallaxView)
+
+</details>
