@@ -75,3 +75,5 @@
     - 현재 진행률 (currentProgress) += diff 한 값을 표시하는 함수
 
 ### 사용 캡처 화면
+
+![이미지](https://user-images.githubusercontent.com/33802191/151901366-d7b7fba2-3d36-472c-8728-f76224bb37cb.gif)
