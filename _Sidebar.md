@@ -11,6 +11,6 @@
 
 <summary><strong>Coordinator.Behavior</strong></summary>
 
-- [TranslactionBehavior](https://github.com/sieunju/widget/wiki/TranslationBehavior)
+- [TranslationBehavior](https://github.com/sieunju/widget/wiki/TranslationBehavior)
 
 </details>
