@@ -25,3 +25,12 @@
 - [ParallaxView](https://github.com/sieunju/widget/wiki/ParallaxView)
 
 </details>
+
+<details>
+
+<summary><strong>ViewPager2</strong></summary>
+
+- [LineIndicator](https://github.com/sieunju/widget/wiki/LineIndicator)
+- [CustomLinearScroller](https://github.com/sieunju/widget/wiki/CustomLinearScroller)
+
+</details>
