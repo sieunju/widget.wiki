@@ -23,6 +23,7 @@
 <summary><strong>RecyclerView</strong></summary>
 
 - [ParallaxView](https://github.com/sieunju/widget/wiki/ParallaxView)
+- [CustomLinearScroller](https://github.com/sieunju/widget/wiki/CustomLinearScroller)
 
 </details>
 
@@ -31,6 +32,5 @@
 <summary><strong>ViewPager2</strong></summary>
 
 - [LineIndicator](https://github.com/sieunju/widget/wiki/LineIndicator)
-- [CustomLinearScroller](https://github.com/sieunju/widget/wiki/CustomLinearScroller)
 
 </details>
