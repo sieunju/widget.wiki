@@ -3,6 +3,7 @@
 ### 요약 (Summary)
 
 - 간단한 속성값으로 Corner, Border, Selected, Enable 처리 할 수 있는 ViewClass 입니다.
+(Custom View that can process Corner, Border, Selected, and Enable as attribute values.)
 
 ### 지원하는 기능 (Supported Features)
 
